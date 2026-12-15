@@ -1,0 +1,1 @@
+PAPA PULSE for Windows x64 | [Download Papa.exe](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest/download/Papa.exe) | [Release history](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases)
