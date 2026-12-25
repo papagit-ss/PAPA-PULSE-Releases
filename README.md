@@ -8,15 +8,11 @@
 **موزیک‌پلیر مدرن، سریع و هوشمند با تم پویای کاور، صدای Hi-Res و متن همگام**
 
 <p>
-  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/papagit-ss/PAPA-PULSE-Releases?style=for-the-badge&color=8A6BFF&label=Latest%20Release" alt="Latest Release" />
-  </a>
-  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases">
-    <img src="https://img.shields.io/github/downloads/papagit-ss/PAPA-PULSE-Releases/total?style=for-the-badge&color=22C55E&label=Downloads" alt="Downloads" />
-  </a>
-  <img src="https://img.shields.io/badge/Windows%2011-x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 11" />
-  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/papagit-ss/PAPA-PULSE-Releases?style=for-the-badge&color=8A6BFF&label=Latest%20Release" alt="Latest Release" /></a>
+  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases"><img src="https://img.shields.io/github/downloads/papagit-ss/PAPA-PULSE-Releases/total?style=for-the-badge&color=22C55E&label=Downloads" alt="Downloads" /></a>
+  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest/download/Papa.exe"><img src="https://img.shields.io/badge/Windows%2011-x64%20Download-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows 11 x64" /></a>
+  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest"><img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" /></a>
+  <a href="https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest"><img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" /></a>
 </p>
 
 <p>
@@ -41,9 +37,9 @@
 
 | Platform · پلتفرم | Package · فایل نصب | Requirements · پیش‌نیاز | Download · لینک دانلود |
 | :--- | :--- | :--- | :--- |
-| **Windows 11 / 10 (64-bit)** | `Papa.exe` (Portable, Self-Contained) | Windows 10/11 x64 — بدون نیاز به نصب .NET | [**Download Latest `Papa.exe`**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest/download/Papa.exe) |
-| **Android** | `PAPA-PULSE-Android.apk` | Android 8.0+ (API 26+) | [**View Releases & APK**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases) |
-| **macOS** | `.dmg` (Apple Silicon & Intel) | macOS 12+ | [**View Releases & DMG**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases) |
+| **Windows 11 / 10 (64-bit)** | `PAPA-PULSE-Windows-x64.exe` (`Papa.exe` Portable) | Windows 10/11 x64 — بدون نیاز به نصب .NET | [**⬇️ Download Windows x64**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest/download/Papa.exe) |
+| **Android** | `PAPA-PULSE-Android.apk` | Android 8.0+ (API 26+) | [**⬇️ Releases & APK**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest) |
+| **macOS** | `.dmg` (Apple Silicon & Intel) | macOS 12+ | [**⬇️ Releases & DMG**](https://github.com/papagit-ss/PAPA-PULSE-Releases/releases/latest) |
 
 > **نکته اجرا در ویندوز (Windows SmartScreen):** چون نسخه رایگان گیت‌هاب بدون گواهی پولی امضا شده است، ممکن است در اولین اجرا ویندوز پیام آبی SmartScreen نمایش دهد؛ کافی است روی **More info** و سپس **Run anyway** کلیک کنید. تمام فایل‌ها با هش `SHA-256` و بررسی خودکار داخلی ارائه می‌شوند.
 
