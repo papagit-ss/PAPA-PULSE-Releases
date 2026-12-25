@@ -16,8 +16,8 @@ Online features can be disabled at any time in Settings. When enabled and trigge
 - **Optional AI Sync / Lyric Finder:** If you voluntarily enter your own API key (e.g., Gemini, OpenAI, Groq, or Genius), your key is stored locally on your device (encrypted via Windows DPAPI on desktop) and sent directly from your device to the provider you chose when you run an AI request. We never see, proxy, or store your keys.
 - **Update Check (Desktop):** The Windows build checks GitHub Releases (`papagit-ss/PAPA-PULSE-Releases`) to notify you of new versions and verifies SHA-256 integrity before updating.
 
-### 3. Data Sharing & Children's Privacy
-We do not collect, sell, or share personal data with third parties. If you have questions or requests, please open an issue at [github.com/papagit-ss/PAPA-PULSE-Releases/issues](https://github.com/papagit-ss/PAPA-PULSE-Releases/issues).
+### 3. Data Sharing & Contact
+We do not collect, sell, or share personal data with third parties. If you have questions or support requests, contact us at **contact.parasis@gmail.com** or open an issue at [github.com/papagit-ss/PAPA-PULSE-Releases/issues](https://github.com/papagit-ss/PAPA-PULSE-Releases/issues).
 
 ---
 
@@ -28,4 +28,4 @@ We do not collect, sell, or share personal data with third parties. If you have 
 1. **فایل‌های صوتی و اطلاعات محلی:** تمام آهنگ‌ها، پلی‌لیست‌ها، علاقه‌مندی‌ها و متن‌های ذخیره‌شده صرفاً روی دستگاه خودتان باقی می‌مانند. مجوز دسترسی به حافظه صوتی در اندروید فقط برای خواندن و پخش آهنگ‌های گوشی شما و مجوز پخش پس‌زمینه فقط برای کنترل پخش در نوتیفیکیشن است.
 2. **درخواست‌های آنلاین اختیاری:** در صورت روشن بودن قابلیت‌های آنلاین در تنظیمات، هنگام جستجوی متن یا کاور آهنگ، فقط نام آهنگ، نام هنرمند یا مدت‌زمان آن (و هرگز فایل صوتی یا اطلاعات شخصی شما) به سرویس‌های عمومی (`LRCLIB`، `Deezer`، `iTunes`، `NetEase`، `Lyrics.ovh`، `ردیف`) ارسال می‌شود.
 3. **کلیدهای API اختیاری کاربر:** در صورت وارد کردن کلید شخصی هوش مصنوعی (مثل Gemini یا OpenAI)، این کلید فقط به شکل محلی و رمزنگاری‌شده روی دستگاه خودتان ذخیره شده و مستقیم به همان سرویس‌دهنده ارسال می‌شود.
-4. **ارتباط با ما:** برای هرگونه پرسش یا گزارش، از بخش [Issues مخزن رسمی](https://github.com/papagit-ss/PAPA-PULSE-Releases/issues) با ما در ارتباط باشید.
+4. **ارتباط و پشتیبانی:** برای هرگونه پرسش، پشتیبانی یا گزارش مشکل از طریق ایمیل **contact.parasis@gmail.com** یا بخش [Issues مخزن رسمی](https://github.com/papagit-ss/PAPA-PULSE-Releases/issues) با ما در ارتباط باشید.
